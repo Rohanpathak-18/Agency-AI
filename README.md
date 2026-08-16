@@ -1,2 +1,2 @@
 # Agency-AI
-author-rohan pathak
+A react.js project 
